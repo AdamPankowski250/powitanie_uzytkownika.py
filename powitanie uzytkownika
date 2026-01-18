@@ -1,0 +1,12 @@
+#prosty program powitalny
+imie=input("Siemka, jak masz na imię?")
+wiek=input("Mogę spytać ile masz lat?")
+miasto=input("Jakie miasto jest twoim rodzinnym?")
+nastrój=input("Jaki masz dzisiaj nastrój (1-10)?")
+
+powitanie="""Hejo, powiedziałaś że masz na imię %s ja nazywam się Adam
+napisałaś mi też że masz %s lat, ja kończę w tym roku 26, ale czuje się na 18 :)
+twoim miastem rodzinnym jest %s dobrze pamiętam?
+twój nastrój w skali (1-10) to %s """%(imie,wiek,miasto,nastrój)
+
+print(powitanie)
